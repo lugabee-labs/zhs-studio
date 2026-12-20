@@ -1,5 +1,7 @@
 # ZHS Studio
 
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+
 > 把智慧树（知到）共享课的网页播放，变成一个**可停止、可断点续刷、可复盘**的本地面板：自动播完、自动答弹题、每轮留下能直接分析的原始档案。
 
 > ⚠️ **本项目仅供个人学习研究与技术实践。** 禁止用于代刷、代考、代写、商业牟利，或任何违反平台服务条款与学校学术诚信规定的用途。使用可能导致账号被限制或封禁，**风险自担**。完整条款见 [`DISCLAIMER.md`](DISCLAIMER.md) —— 下载或使用即视为接受。
