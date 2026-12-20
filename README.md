@@ -4,7 +4,7 @@
 
 > ⚠️ **本项目仅供个人学习研究与技术实践。** 禁止用于代刷、代考、代写、商业牟利，或任何违反平台服务条款与学校学术诚信规定的用途。使用可能导致账号被限制或封禁，**风险自担**。完整条款见 [`DISCLAIMER.md`](DISCLAIMER.md) —— 下载或使用即视为接受。
 
-`MIT` · `Python ≥ 3.10`（实测 3.12.8）· Windows / macOS / Linux 均可起服务 · 默认只绑 `127.0.0.1`，要让手机连需显式开局域网开关
+`MITNC-1.0` · `Python ≥ 3.10`（实测 3.12.8）· Windows / macOS / Linux 均可起服务 · 默认只绑 `127.0.0.1`，要让手机连需显式开局域网开关
 
 ---
 
@@ -351,7 +351,7 @@ logs/                              # uvicorn stdout / stderr（不入库）
 
 ## 许可与致谢
 
-- 本项目以 **MIT** 许可发布，© 2026 lugabee-labs，详见 [`LICENSE`](LICENSE)（含 Third-party notices）。
+- 本项目以 **MIT + NO CLAUDE License (MITNC-1.0)** 许可发布，© 2026 lugabee-labs，详见 [`LICENSE`](LICENSE)（第三方声明见 [`NOTICE`](NOTICE)）。
 - API 层依赖上游 **[VermiIIi0n/fuckZHS](https://github.com/VermiIIi0n/fuckZHS)**（MIT, © VermiIIi0n）。本仓库**不包含**其源码，运行时由用户自行安装；建议 **pin 到具体 commit**（上游 README 曾提示可能下线），并在你的部署记录里写清版本，保证可复现。
 - 工程思路（可停止任务、限时、倍速、无人值守的取舍）参考了 Autovisor 这类项目的做法，一并致谢。
 

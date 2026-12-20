@@ -34,7 +34,7 @@ CONFIG_EXAMPLE = os.path.join(REPO, "config.example.json")
 
 # ---------------------------------------------------------------- datas
 # web/ 是前端面板（app.py 用 FileResponse 回 index.html）；config.example.json 给「生成配置模板」用。
-# 许可证文件一起发出去：MIT 要求随分发保留版权与许可声明。
+# 许可证文件一起发出去：MITNC-1.0 要求随分发保留版权与许可声明。
 datas = [
     (WEB_DIR, "web"),
     (CONFIG_EXAMPLE, "."),

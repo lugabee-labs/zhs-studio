@@ -14,7 +14,7 @@
 
 注意
 
-    本仓库**不包含**上游源码（不 vendor），用户按 README 自行 clone。这样本项目的 MIT
+    本仓库**不包含**上游源码（不 vendor），用户按 README 自行 clone。这样本项目的 MITNC-1.0
     许可与上游的 MIT 许可互不干扰，也不需要再分发第三方代码。
 """
 import importlib
